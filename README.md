@@ -1,6 +1,6 @@
 # Mark & Dale — Wedding RSVP (Vercel + Neon)
 
-Baby Blue & Butter Yellow (ivory & champagne gold) · **June 17, 2027** · Zamboanga City · RSVP deadline **December 15, 2026**
+Baby Blue & Butter Yellow (ivory & champagne gold) · **June 17, 2027** · Zamboanga City · RSVP deadline **May 17, 2027**
 Made by Love, Anne (@loveanne.ph) & Nexcellent Solutions.
 
 | Page | URL |
